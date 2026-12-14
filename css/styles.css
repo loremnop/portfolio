@@ -13,7 +13,7 @@
     grid-template-areas: 
     ". grid .";
 
-    background-image: url(/images/background.webp);
+    background-image: url(../images/background.webp);
     background-color: antiquewhite;
     background-repeat: no-repeat;
     background-attachment: fixed;
