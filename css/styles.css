@@ -14,6 +14,7 @@
     ". grid .";
 
     background-image: url(images/background.webp);
+    background-color: antiquewhite;
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-position: center;
