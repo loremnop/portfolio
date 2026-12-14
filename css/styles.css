@@ -1,10 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&family=Fascinate+Inline&family=Merienda:wght@300..900&display=swap');
+
 :root {
     --orange-color: #ffb963;
     --purple-color: #bd538d;
     --green-color: #239831;
 }
-
-@import url('https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&family=Fascinate+Inline&family=Merienda:wght@300..900&display=swap');
 
 .g-body {
     display: grid;
@@ -58,6 +58,8 @@
 
 .g-aside {
     grid-area: aside;
+    border-right: var(--orange-color) 1.5px groove;
+    padding-right: 10px;
 }
 
 .g-main {
@@ -111,7 +113,7 @@
     text-align: left;
 }
 
-h3 {
+.g-h2 {
     margin: 10px 10px 4px 10px;
     padding: 0px;
     font-family: "Merienda", Serif;
@@ -149,19 +151,26 @@ h3 {
     flex-direction: column;
 }
 
-figure {
+.g-figure {
     margin: 0px 10px 15px 10px;
     padding: 0px;
 }
 
-figure img {
+.g-figure img {
     border-radius: 5px;
 }
 
-figcaption{
-    color: var(--orange-color);
+.g-figure p {
+    margin-left: 0px;
+}
+
+.g-figcaption{
+    margin: 0px 0px 4px 0px;
+    padding: 0px;
+    font-family: "Merienda", Serif;
+    font-size: 1.5rem;
     font-weight: bold;
-    text-decoration: underline;
+    color: var(--orange-color);
 }
 
 @media screen and (max-width: 858px){
@@ -177,6 +186,15 @@ figcaption{
 
     .g-aside {
         margin-bottom: 10px;
+        border-right: none;
+        padding-right: 0px;
+    }
+
+    .g-figure img {
+        border-radius: 5px;
+        max-width: 80vw;
+        height: auto;
+        max-height: 200px;
     }
     
     .g-nav {
