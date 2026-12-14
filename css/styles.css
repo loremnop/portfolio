@@ -123,6 +123,10 @@
     color: var(--orange-color);
 }
 
+#p-home #s-welcome {
+    margin-top: 0px;
+}
+
 #p-resume #s-workExperience {
     table {
         border-collapse: collapse;
